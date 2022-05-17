@@ -1,0 +1,7 @@
+Life is a beautiful journey that is meant to be embraced to the fullest every day. However, that doesn’t mean you always wake up ready to seize the day, and sometimes need a reminder that life is a great gift. One important aspect of Life is that it keeps going forward. This means nothing is permanent. Hence, there should be a reason to stay in dejection. A happy occasion will come to pass, just like a sad one. Above all, one must be optimistic no matter how bad things get. This is because nothing will stay forever. Every situation, occasion, and event shall pass. This is certainly a beauty of Life.
+
+Many people become very sad because of failures. However, these people certainly fail to see the bright side. The bright side is that there is a reason for every failure. Therefore, every failure teaches us a valuable lesson. This means every failure builds experience. This experience is what improves the skills and efficiency of humans.
+
+Probably a huge number of individuals complain that Life is a pain. Many people believe that the word pain is a synonym for Life. However, it is pain that makes us stronger. Pain is certainly an excellent way of increasing mental resilience. Above all, pain enriches the mind.
+
+The uncertainty of death is what makes life so precious. No one knows the hour of one’s death. This probably is the most important reason to live life to the fullest. Staying in depression or being a workaholic is an utter wastage of Life. One must certainly enjoy the beautiful blessings of Life before death overtakes.
